@@ -1,0 +1,12 @@
+def print_name(number, n):
+   
+    if n == 0:
+        return
+    print(number)
+    print_name(number, n - 1)
+
+
+number = input("Enter the number: ")
+N = int(input("Enter N: "))
+print_name(number, N)
+

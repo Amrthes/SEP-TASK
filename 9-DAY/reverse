@@ -1,0 +1,13 @@
+
+n = int(input("Enter number of elements: "))
+arr = []
+
+for i in range(n):
+    element = int(input(f"Enter element {i+1}: "))
+    arr.append(element)
+
+print("Original array:", arr)
+
+
+rev_arr = arr[::-1]
+print("Reversed array:", rev_arr)
